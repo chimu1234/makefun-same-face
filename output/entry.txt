@@ -1,0 +1,7 @@
+FACELOCK-9 v2: paste ANCHOR verbatim; slots only change.
+ANCHOR "Mara,31,oval face,eyes 1 eye-width apart,low straight brows,narrow nose,full lower lip,matte skin,mole under left eye,blunt black bob,straight hairline"
+REF 9-grid front/3-4/profile x neutral/smile/frown; face-ref .85 (close-up .9,full-body .75+inpaint),seed 90210,LoRA .7.
+LOCK matte gouache,paper grain,#F2E6D0/#8C3B2E/#22403C; soft key left 45deg 5200K,fill -2,warm rim right,low contrast.
+USE ANCHOR+[SCENE=studio][POSE=stand,chin level][WEAR=rust cardigan,cream tee][CAM=50mm waist-up][EXPR=half-smile]+LOCK. NEG lookalike,beautified,age/mole shift,extra fingers,text.
+SCENES (ANCHOR+LOCK each) 1 rainy bookshop,wet umbrella,85mm close-up,worried glance. 2 night tram,full-body,gripping rail,35mm,laughing,cardigan/striped dress. 3 rooftop,kneeling by tomatoes,50mm,proud grin,soil hands.
+QC reject mole/eye-gap/bob/key/palette drift,merged hands,glossy skin. Fix ref +.05,seed+-1. New face: swap ANCHOR+REF only.
